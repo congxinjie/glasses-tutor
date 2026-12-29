@@ -1,0 +1,7 @@
+.aix
+*.pyc
+__pycache__/
+.DS_Store
+.env
+*.log
+node_modules/

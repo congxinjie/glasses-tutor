@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/draw/draw",
+    "pages/dbg/dbg"
+  ],
+  "window": {
+    "navigationBarTitleText": "微处理器助教"
+  },
+  "permissions": [
+    "CAMERA",
+    "INTERNET"
+  ]
+}
